@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us | Carbo-Reduce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-green-50 to-blue-50 font-sans text-gray-800">
+
+    <header class="bg-white shadow-lg py-4">
+        <nav class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="pho/logo.jpg" alt="Carbo-Reduce Logo" class="h-10 w-10 rounded-full object-cover">
+                <h1 class="text-3xl font-extrabold text-green-700">Carbo-Reduce</h1>
+            </a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="text-gray-600 hover:text-green-700 font-medium">Home</a>
+                <a href="carbo-oxi-rate.html" class="text-gray-600 hover:text-green-700 font-medium">Carbo-Oxi Rate</a>
+                <a href="health-issues.html" class="text-gray-600 hover:text-green-700 font-medium">Health Issues</a>
+                <a href="leaderboard.html" class="text-gray-600 hover:text-green-700 font-medium">Leaderboard</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex items-center justify-center min-h-screen py-12 px-4" style="background-image: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?q=80&w=2070&auto=format&fit=crop'); background-size: cover; background-position: center;">
+        <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl p-8 space-y-6 backdrop-blur-sm bg-opacity-80">
+
+            <div id="signup-form" class="space-y-6">
+                <h2 class="text-3xl font-bold text-center text-green-800">Create Your Account</h2>
+                <form>
+                    <div>
+                        <label for="signup-name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                        <input type="text" id="signup-name" placeholder="Karim ali" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <label for="signup-email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                        <input type="email" id="signup-email" placeholder="akabar@gmail.com" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <label for="signup-password" class="block text-sm font-medium text-gray-700">Password</label>
+                        <input type="password" id="signup-password" placeholder="••••••••" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-lg text-lg font-medium text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition duration-300">
+                            Sign Up
+                        </button>
+                    </div>
+                </form>
+                <p class="text-center text-sm text-gray-600">
+                    Already have an account? 
+                    <button id="show-login-btn" class="font-medium text-blue-600 hover:text-blue-500">Log In</button>
+                </p>
+            </div>
+
+            <div id="login-form" class="hidden space-y-6">
+                <h2 class="text-3xl font-bold text-center text-green-800">Welcome Back!</h2>
+                <form>
+                    <div>
+                        <label for="login-email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                        <input type="email" id="login-email" placeholder="rahim@karim.com" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <label for="login-password" class="block text-sm font-medium text-gray-700">Password</label>
+                        <input type="password" id="login-password" placeholder="••••••••" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-full shadow-lg text-lg font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition duration-300">
+                            Log In
+                        </button>
+                    </div>
+                </form>
+                <p class="text-center text-sm text-gray-600">
+                    Don't have an account? 
+                    <button id="show-signup-btn" class="font-medium text-green-600 hover:text-green-500">Sign Up</button>
+                </p>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Carbo-Reduce. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Get elements
+        const signupForm = document.getElementById('signup-form');
+        const loginForm = document.getElementById('login-form');
+        const showLoginBtn = document.getElementById('show-login-btn');
+        const showSignupBtn = document.getElementById('show-signup-btn');
+
+        // Event listener to show login form
+        showLoginBtn.addEventListener('click', () => {
+            signupForm.classList.add('hidden');
+            loginForm.classList.remove('hidden');
+        });
+
+        // Event listener to show sign up form
+        showSignupBtn.addEventListener('click', () => {
+            loginForm.classList.add('hidden');
+            signupForm.classList.remove('hidden');
+        });
+    </script>
+
+</body>
+</html>
